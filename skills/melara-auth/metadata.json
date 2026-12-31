@@ -1,0 +1,7 @@
+{
+  "name": "melara-auth",
+  "version": "0.1.0",
+  "description": "Configure Sign in with Melara using @melara/auth for Hono, Next.js App Router, and React apps.",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/melaralabs/skills"
+}

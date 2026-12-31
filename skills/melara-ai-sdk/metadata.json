@@ -1,0 +1,7 @@
+{
+  "name": "melara-ai-sdk",
+  "version": "0.1.0",
+  "description": "Integrate @melara/ai-sdk-provider with AI SDK 7 for chat, responses, embeddings, images, speech, transcription, guardrails, ZDR, and offline tests.",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/melaralabs/skills"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "melara-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for Melara SDKs and APIs.",
+  "author": {
+    "name": "Melara Labs",
+    "url": "https://github.com/melaralabs"
+  },
+  "repository": "https://github.com/melaralabs/skills",
+  "license": "Apache-2.0",
+  "skills": [
+    "./skills/melara-auth",
+    "./skills/melara-ai-sdk",
+    "./skills/melara-responses",
+    "./skills/melara-decisions"
+  ]
+}

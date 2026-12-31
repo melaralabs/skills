@@ -1,0 +1,7 @@
+{
+  "name": "melara-decisions",
+  "version": "0.1.0",
+  "description": "Use Melara /v1/decisions, /v1/systemone, and /v1/extractions endpoints with strict input and asset validation.",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/melaralabs/skills"
+}

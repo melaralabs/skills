@@ -1,0 +1,7 @@
+{
+  "name": "melara-responses",
+  "version": "0.1.0",
+  "description": "Build streaming, compaction, and multi-turn call_model tool loops against the Melara Responses API in Python, Go, and TypeScript.",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/melaralabs/skills"
+}
