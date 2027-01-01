@@ -33,7 +33,7 @@ with Melara() as client:
     )
 ```
 
-Use `provider={"zdr": True}` for zero data retention routing.
+Use `provider={"zdr": True}` for zero data retention routing, or `provider={"verified_zdr": True}` / `provider={"zdr": "verified"}` to require Verified ZDR endpoints.
 
 ## Go (`github.com/melaralabs/melara-go`)
 

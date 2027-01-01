@@ -53,7 +53,7 @@ Use `MELARA_BASE_URL` (including `/v1`) when targeting another gateway origin.
 - Chat completions: `provider(modelId)` or `provider.chat(modelId)`.
 - Responses API: `provider.responses(modelId)` (`store: false` by default).
 - Speech and transcription: `provider.speechModel(modelId)` and `provider.transcriptionModel(modelId)`.
-- Zero data retention: pass `{ provider: { zdr: true } }` (never dropped when combined with `extraBody` or `providerOptions`).
+- Zero data retention: pass `{ provider: { zdr: true } }` for ZDR endpoints, `{ provider: { verified_zdr: true } }` or `{ provider: { zdr: "verified" } }` to require Verified ZDR endpoints (never dropped when combined with `extraBody` or `providerOptions`).
 - Guardrails: pass workspace guardrail names in `providerOptions.melara.guardrails`; per-call rules add on top of key and workspace guardrails.
 
 ## Error handling and offline tests
